@@ -1,0 +1,55 @@
+div p{
+    color: blue;
+}
+input[type="password"] {
+    border: 1px solid red;}
+    
+h2 + p{
+    color: green;
+}
+h2 ~ p {
+    color: purple;
+}
+button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+
+
+input:focus {
+    border: 2px solid blue;
+    outline: none;
+}
+li:first-child {
+color: red;
+}
+li:nth-child(2) {
+    color: green;
+}
+li:last-child {
+    color: blue;
+}
+
+.card {
+    width: 300px;
+    border: 1px solid #ccc;
+    background-color: red;
+    padding: 30px;
+/*
+    margin: 20px;
+    margin: 20px 30px;
+    */
+    margin: 20px 30px 40px 50px;
+}   
+*
+*{
+    box-sizing: border-box;
+}
+p {
+    font-size: 24px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+}
